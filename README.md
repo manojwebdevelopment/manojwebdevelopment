@@ -146,7 +146,7 @@ const developer = {
 
 <div align="center">
   <a href="https://buymeacoffee.com/manojwebdevelopment">
-  <img src="https://cdn.buymeacoffee.com/uploads/project_updates/2023/12/08f1cf468ace518fc8cc9e352a2e613f.png" alt="BuyMeACoffee" /></a>
+  <img src="https://cdn.buymeacoffee.com/uploads/project_updates/2023/12/08f1cf468ace518fc8cc9e352a2e613f.png" alt="BuyMeACoffee" width="100px" height="100px" /></a>
 </div>
 
 ---
